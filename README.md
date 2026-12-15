@@ -20,7 +20,7 @@ A full-stack web app that classifies the sentiment of any text as positive or ne
 3. FastAPI runs the text through the sentiment model, saves the result in SQLite, and returns the label and score.
 4. On page load (and after each analysis), React calls `GET /history` and displays the saved results.
 
-The model is pretrained. My work is the application around it: the API, database, and frontend, including input validation, loading and error states, and CORS configuration.
+The model is pretrained. My work is the application around it: the API, database, and frontend, including request validation with Pydantic, loading and error states, and CORS configuration.
 
 ## Run Locally
 
